@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mfnav"
+version = "2026.1221.1430"
+description = "Python client for the mfnav.in API: Indian mutual fund NAV history from AMFI, free and without an API key"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["amfi", "mutual-funds", "nav", "india", "finance", "market-data"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Investment",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mfnav.in"
+Documentation = "https://mfnav.in/api-docs"
+"OpenAPI spec" = "https://mfnav.in/openapi.json"
+Source = "https://github.com/ukkit/mfnav.in"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mfnav"]

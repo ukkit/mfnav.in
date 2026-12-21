@@ -1,0 +1,13 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "mfnav.in",
+  "description": "Free API and Python client for Indian mutual fund NAV history as published by AMFI: lookup by scheme code or ISIN, full NAV history, every scheme's NAV on a given date, and computed risk metrics. No API key or registration.",
+  "folders": ["docs"],
+  "excludeFolders": ["tests", "dist"],
+  "rules": [
+    "The base URL is https://mfnav.in and no API key, registration or paid tier exists.",
+    "A scheme is identified by its AMFI scheme code (integer) or its ISIN (string); both work on /api/funds/{id} and /api/nav/{id}.",
+    "Date mode (/api/date/{nav_date}) returns every scheme's NAV on one date, which mfapi.in does not offer.",
+    "NAV and scheme data are free for any use including commercial; the calculated metrics on /api/funds/{scheme_code} are reserved, see https://mfnav.in/terms."
+  ]
+}

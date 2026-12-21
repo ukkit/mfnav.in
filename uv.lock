@@ -1,0 +1,8 @@
+version = 1
+revision = 3
+requires-python = ">=3.9"
+
+[[package]]
+name = "mfnav"
+version = "2026.1221.1430"
+source = { editable = "." }
