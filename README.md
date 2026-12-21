@@ -1,5 +1,9 @@
 # mfnav
 
+[![PyPI](https://img.shields.io/pypi/v/mfnav)](https://pypi.org/project/mfnav/)
+[![Python versions](https://img.shields.io/pypi/pyversions/mfnav)](https://pypi.org/project/mfnav/)
+[![Licence](https://img.shields.io/pypi/l/mfnav)](https://github.com/ukkit/mfnav.in/blob/master/LICENSE)
+
 Python client for the [mfnav.in](https://mfnav.in) API: daily NAV history for every
 Indian mutual fund scheme published by AMFI, from April 2006 to today.
 
@@ -49,7 +53,7 @@ Indian mutual fund NAV data as published by AMFI, and nothing else. There is no 
 NSE/BSE, index or real-time price data here, and none is planned.
 
 Full endpoint reference: [mfnav.in/api-docs](https://mfnav.in/api-docs), or
-[docs/api.md](docs/api.md) in this repo.
+[docs/api.md](https://github.com/ukkit/mfnav.in/blob/master/docs/api.md) in this repo.
 
 ## Errors and rate limits
 
