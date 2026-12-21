@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 from typing import Any, Iterator
 
-__version__ = "2026.1221.1430"
+__version__ = "0.1.0"
 __all__ = ["Client", "MfnavError", "paginate"]
 
 BASE_URL = "https://mfnav.in"

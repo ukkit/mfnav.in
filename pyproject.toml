@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "mfnav"
-version = "2026.1221.1430"
+version = "0.1.0"
 description = "Python client for the mfnav.in API: Indian mutual fund NAV history from AMFI, free and without an API key"
 readme = "README.md"
 requires-python = ">=3.9"

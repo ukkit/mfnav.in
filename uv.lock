@@ -4,5 +4,5 @@ requires-python = ">=3.9"
 
 [[package]]
 name = "mfnav"
-version = "2026.1221.1430"
+version = "0.1.0"
 source = { editable = "." }
